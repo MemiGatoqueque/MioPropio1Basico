@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    min-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+    background-image: 
+        linear-gradient(rgba(85, 114, 151, 0.253), rgba(75, 41, 41, 0.171)), 
+        url('../Recursos/fondo.jpg'); 
+    background-size: cover;
+    background-position: center 81%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #fffffff1;
+}
+
+main {
+    margin: 0;
+}
+
+/* ENVOLVERE TODITO AQUI PARA NO ANDAR WEANDO TANTO */
+.contenedor-principal {
+    max-width: 800px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 50px;
+}
+
+/* Textos*/
+
+/*Caracteristicas del Titulo*/
+h1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 36px;
+    margin: 0;
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.9);
+    font-weight: bold;
+    text-align: center;
+}
+
+/*Caracteristicas de los parrafos*/
+p {
+    margin: 0;
+    font-weight: bold;
+    text-align: left;
+    text-shadow: 2px 2px 2px rgba(27, 27, 27, 0.938);
+}
+
+/*Caja donde va la dedicatoria (el texto)*/
+.caja-dedicatoria {
+    border-radius: 90%;
+    margin: 0;
+    height: auto;
+}
+
+/*Caja donde va la su existencia uwu*/
+.subtitulo-principal {
+    font-size: 20px;
+    margin-bottom: 30px;
+    font-style: italic;
+    color: #fafaff;
+    text-align: center;
+    text-shadow: 2px 2px 2px rgba(27, 27, 27, 0.938);
+}
+
+/*Donde va el texto*/
+.dedicatoria {
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0px auto;
+    border-radius: 10px;
+    width: 76%;
+    background-color: #718fbec2;
+    color: #faf2f2;
+    padding: 30px;
+}
+
+/* caja de Imagenes*/
+
+/* lista links*/
+.lista-paginas ul {
+    color: #202020;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    list-style: none;
+    padding: 20px 40px;
+    gap: 10px;
+    width: fit-content;
+    margin: 30px auto;
+    background-color: #718fbea2;
+    border-radius: 21%;
+}
+
+.lista-paginas li a {
+    text-decoration: none;
+    color: #f3e9e9;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.lista-paginas li a:hover {
+    color: #6a4c93;
+}
